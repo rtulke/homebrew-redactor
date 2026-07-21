@@ -18,8 +18,8 @@
 class Redactor < Formula
   desc "Anonymize texts, logs, READMEs and code"
   homepage "https://github.com/rtulke/redactor"
-  url "https://github.com/rtulke/redactor/archive/refs/tags/v1.3.1.tar.gz"
-  sha256 "f26d4c587ec9bc4e71ab3293d93ce8671543d2ce5813311206b64b0fd678ae46"
+  url "https://github.com/rtulke/redactor/archive/refs/tags/v1.3.2.tar.gz"
+  sha256 "ba67c94d9491703ba5ef172750a5148d2cd27e8e18583ba71c0d7fe52d85ab56"
   license "MIT"
 
   head "https://github.com/rtulke/redactor.git", branch: "main"
